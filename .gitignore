@@ -1,0 +1,17 @@
+.localenv/
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+*.flag
+*.json
+*.jsonl
+clients/
+origin
+pin
+.env*
+*.pem
+*.key
+*.sqlite*
+.last-*
+.portable-consent
