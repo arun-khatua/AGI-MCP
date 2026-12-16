@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AGI-MCP • Desktop demo</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#080f19;color:#eef5ff;font:16px/1.5 system-ui,sans-serif}main{width:min(1100px,92%);margin:5vh auto}header,footer{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}a{color:#64e2cb}header strong{letter-spacing:.1em}h1{font-size:clamp(28px,5vw,52px);letter-spacing:-.045em;margin:4vh 0 2vh}video{display:block;width:100%;border-radius:14px;background:#000;aspect-ratio:1092/502}footer{margin-top:20px;color:#b6c7d9}button{cursor:pointer;border:0;border-radius:30px;padding:12px 22px;background:#64e2cb;color:#08141f;font:inherit;font-weight:650}
+</style>
+<main>
+<header><strong>AGI-MCP</strong><a href="https://github.com/arun-khatua/AGI-MCP">View on GitHub ↗</a></header>
+<h1>From voice to action</h1>
+<video id="demo" autoplay muted playsinline controls loop preload="auto" poster="preview.jpg" src="demo.mp4" aria-label="English desktop demonstration of VS Code, Chrome and Gmail"></video>
+<footer><button id="sound">Enable sound</button><span>English dub · 5 min 34 sec</span><a href="demo.mp4" download>Download MP4</a></footer>
+</main>
+<script>
+const v=document.querySelector('video'),b=document.querySelector('button');
+v.addEventListener('volumechange',()=>b.textContent=v.muted?'Enable sound':'Mute');
+b.onclick=()=>{v.muted=!v.muted;if(v.paused)v.play().catch(()=>{})};
+v.play().catch(()=>{b.textContent='Play with sound'});
+</script>
+</html>
