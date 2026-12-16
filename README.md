@@ -19,9 +19,11 @@ AGI-MCP lets a trusted assistant work with documents, inspect system status and 
 
 ## Demo
 
-[![Play the English desktop demo showing VS Code, Chrome and Gmail](docs/preview.jpg)](https://github.com/arun-khatua/AGI-MCP/raw/refs/heads/main/docs/demo.mp4)
+[![Animated desktop demo showing VS Code, Chrome and Gmail](docs/preview.gif)](https://arun-khatua.github.io/AGI-MCP/)
 
-**[Watch or download the English demo](docs/demo.mp4)** · 5 min 34 sec · Two synthetic English voices
+**[Watch the full video with sound controls ↗](https://arun-khatua.github.io/AGI-MCP/)** · [Download MP4](https://github.com/arun-khatua/AGI-MCP/raw/refs/heads/main/docs/demo.mp4)
+
+The animation loops silently. Open the player and select **Enable sound** for the English conversation.
 
 | Time | What to watch |
 | --- | --- |
