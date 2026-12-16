@@ -41,7 +41,7 @@ Use a writable checkout on Linux with Python 3.11 or newer, Git, venv and Tk. On
 ```bash
 git clone https://github.com/arun-khatua/AGI-MCP.git
 cd AGI-MCP
-bash setup_local.sh
+./manage.sh start
 ```
 
 Setup creates a virtual environment, installs dependencies, generates client settings and checks the local connection. Look for a PASS message covering 38 distinct tools and four read-only calls.
